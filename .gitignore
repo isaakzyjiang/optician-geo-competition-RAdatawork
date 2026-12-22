@@ -1,0 +1,20 @@
+# --- Secrets ---
+ors_key.txt
+
+# --- Raw / private research data (never publish) ---
+*.rda
+*.RData
+OpticianDataSample*
+
+# --- Reference data: download it, don't ship it (see data/reference/SOURCE.md) ---
+data/reference/plz-5stellig.geojson
+
+# --- Derived outputs: built by run.R from private data (never publish) ---
+output/*
+!output/.gitkeep
+
+# --- R / OS session cruft ---
+.Rhistory
+.Rapp.history
+.DS_Store
+.Rproj.user/
